@@ -1,0 +1,15 @@
+# Derlenmiş program
+*.exe
+oyun.exe
+
+# MSYS2/MinGW derleme artıkları (varsa)
+*.o
+*.a
+
+# Ses/Font dosyaları (İsteğe bağlı - eğer lisansları paylaşmanıza izin vermiyorsa)
+# *.wav
+# *.ogg
+# *.ttf
+
+# VS Code ayarları (İsteğe bağlı - genellikle kişiseldir)
+# .vscode/
