@@ -4,6 +4,8 @@ Klasik Yılan (Snake) oyununun C++ ve SFML kütüphanesi kullanılarak geliştir
 
 ---
 
+![Yılan Oyunu Ekran Görüntüsü](Oyun-Goruntusu.png)
+
 ## ✨ Öne Çıkan Özellikler
 
 * **Klasik Oynanış:** Yemleri yiyerek büyüyen ve duvarlardan/kuyruktan kaçınmanız gereken akıcı yılan hareketi.
@@ -51,7 +53,7 @@ Bu proje, **MSYS2 MinGW-w64** ortamı için yapılandırılmıştır.
 2.  **Projeyi Klonlayın:**
     * İstediğiniz bir klasöre gidin ve Git kullanarak bu depoyu klonlayın:
         ```bash
-        git clone [https://github.com/KULLANICI_ADINIZ/SFML-Yilan-Oyunu.git](https://github.com/KULLANICI_ADINIZ/SFML-Yilan-Oyunu.git)
+        git clone (https://github.com/alisemiz/SFML-Yilan-Oyunu.git)
         cd SFML-Yilan-Oyunu
         ```
     * _(Yukarıdaki URL'yi kendi GitHub depo URL'niz ile değiştirmeyi unutmayın!)_
